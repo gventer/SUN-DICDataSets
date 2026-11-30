@@ -36,6 +36,12 @@ The test directories include combinations of:
 
 Image sequences are provided in `8bit` and `16bit` folders for available tests. The `Camera1` and `Camera2` folders identify the camera used to acquire the images. Calibration project files are provided in calibration directories where available.
 
+## HEPlateWithHole
+
+[`HEPlateWithHole`](HEPlateWithHole/) contains DIC data for tensile tests of plates containing a central hole. The directory-specific documentation provides specimen details, experimental setup, test conditions, and the available image sequences.
+
+The directory may include image sequences, SUN-DIC `.ini` configurations, calibration information, photographs, or supporting material for the plate-with-hole tests. Consult the directory-specific documentation before processing or interpreting the data.
+
 # Using the Data with SUN-DIC
 
 1. Install SUN-DIC using the instructions in the [SUN-DIC repository](https://github.com/gventer/SUN-DIC#installation).
@@ -46,7 +52,7 @@ Image sequences are provided in `8bit` and `16bit` folders for available tests. 
    git clone https://github.com/gventer/SUN-DICDataSets.git
    ```
 
-3. Choose a specimen and test directory, then open the corresponding `.ini` file in SUN-DIC.
+3. Choose a test series and specimen, then open the corresponding `.ini` file in SUN-DIC.
 
    The configuration files reference image folders such as:
 
@@ -57,7 +63,7 @@ Image sequences are provided in `8bit` and `16bit` folders for available tests. 
 
    Keep these folders in their original relative locations.
 
-4. Review the specimen and test-series documentation before interpreting the results.
+4. Review the series and specimen documentation before interpreting the results.
 
 The included configuration files are example analysis setups and may need to be adjusted for:
 
@@ -73,13 +79,13 @@ The Markdown files document the experimental context and specimen-specific test 
 # Notes and Limitations
 
 - This repository contains experimental data and example configurations; SUN-DIC itself is maintained separately.
-- The included configurations are primarily set up for 2D analysis using Camera 2.
-- The series documentation describes the camera setup and the limitations associated with the available calibration data.
-- Image bit depth, test sequence, calibration availability, and configuration files vary by specimen.
+- The included configurations are set up for 2D analysis using the available camera views.
+- Series documentation describes the camera arrangement and limitations associated with the available calibration data.
+- Image bit depth, test sequence, calibration availability, and configuration files vary by test series and specimen.
 - Consult the corresponding Markdown documentation and `.ini` file before processing a dataset.
 - DIC results depend on the analysis settings and experimental conditions.
 - The included configurations should be considered starting points rather than guarantees of particular results.
-- Some tests involve large deformation or plastic deformation, and may require a relative correlation strategy.
+- Some tests involve large deformation or plastic deformation and may require a relative correlation strategy.
 
 # Repository Structure
 
@@ -87,49 +93,60 @@ A simplified view of the repository structure is shown below:
 
 ```text
 SUN-DICDataSets/
-└── HEDogbone/
-    ├── GeneralDescription.md
-    ├── LDPE/
-    │   ├── LDPE.md
-    │   ├── Calibration/
-    │   ├── NoiseFloor/
-    │   ├── RBM/
-    │   └── Test/
-    ├── PA66/
-    │   ├── PA66.md
-    │   ├── Calibration/
-    │   ├── NoiseFloor/
-    │   ├── RBM/
-    │   └── Test/
-    ├── PP/
-    │   ├── PP.md
-    │   ├── Calibration/
-    │   ├── NoiseFloor/
-    │   ├── RBM/
-    │   └── Test/
-    ├── Sample6/
-    │   ├── Sample6.md
-    │   ├── Callibration/
-    │   ├── NoiseFloor/
-    │   ├── RBM/
-    │   ├── Test1/
-    │   ├── Test2/
-    │   ├── Test3/
-    │   └── TestPlastic/
-    ├── Sample6R/
-    │   ├── Sample6R.md
-    │   ├── Calibration/
-    │   ├── NoiseFloor/
-    │   ├── RBM/
-    │   ├── Test1/
-    │   ├── Test2/
-    │   ├── Test3/
-    │   └── TestPlastic/
-    ├── Photos/
-    └── SSMaterialData/
+├── HEDogbone/
+│   ├── GeneralDescription.md
+│   ├── LDPE/
+│   │   ├── LDPE.md
+│   │   ├── Calibration/
+│   │   ├── NoiseFloor/
+│   │   ├── RBM/
+│   │   └── Test/
+│   ├── PA66/
+│   │   ├── PA66.md
+│   │   ├── Calibration/
+│   │   ├── NoiseFloor/
+│   │   ├── RBM/
+│   │   └── Test/
+│   ├── PP/
+│   │   ├── PP.md
+│   │   ├── Calibration/
+│   │   ├── NoiseFloor/
+│   │   ├── RBM/
+│   │   └── Test/
+│   ├── Sample6/
+│   │   ├── Sample6.md
+│   │   ├── Callibration/
+│   │   ├── NoiseFloor/
+│   │   ├── RBM/
+│   │   ├── Test1/
+│   │   ├── Test2/
+│   │   ├── Test3/
+│   │   └── TestPlastic/
+│   ├── Sample6R/
+│   │   ├── Sample6R.md
+│   │   ├── Calibration/
+│   │   ├── NoiseFloor/
+│   │   ├── RBM/
+│   │   ├── Test1/
+│   │   ├── Test2/
+│   │   ├── Test3/
+│   │   └── TestPlastic/
+│   ├── Photos/
+│   └── SSMaterialData/
+└── HEPlateWithHole/
+│   │   ├── GeneralDescription.md
+│   │   ├── PlateWithHole.md
+│   │   ├── Photos/
+│   │   ├── Calibration/
+│   │   ├── NoiseFloor/
+│   │   ├── RBM/
+│   │   ├── Test1/
+│   │   ├── Test2/
+│   │   ├── Test3/
+│   │   └── TestPlastic/
 ```
 
-Each image sequence is generally organized by camera and image bit depth:
+Where applicable, an image sequence is generally organized by camera and image bit depth:
 
 ```text
 TestName/

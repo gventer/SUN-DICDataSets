@@ -1,0 +1,65 @@
+[_file_info]
+version=4.1.0.0
+type=camera_calibration_parameter
+[parameter_description]
+name=PrjCalLDPE
+display_name=
+description=Full calibration
+last_changed_time=134394819872173504
+used_calibration_target=Pl-08-WMB_9x9
+calibration_guid=5f8e3d88-5852-401a-85cd-eddec2e39a25
+optimization_residual=0.739897132
+mean_cameras_temperature=44 absolute C
+[camera_units]
+camera_pos_1=camera_pos_1
+camera_pos_2=camera_pos_2
+[intrinsic_projection_parameter.camera_pos_1]
+focal_length=16377.084328893332 16376.299219243059
+principal_point=2055.5125163863559 1615.2763168370511
+dist_radial_k1=-0.11685604218600382
+dist_radial_k2=0.52313365439893855
+dist_tangential_p1=0.00088217955057728534
+dist_tangential_p2=-1.7795565657942448e-05
+skew_coefficient=0
+[intrinsic_projection_error.camera_pos_1]
+focal_length=2.39699793 2.33268547
+principal_point=2.92752743 3.4983654
+dist_radial_k1=0.00107098103
+dist_radial_k2=0.055644732
+dist_radial_k3=0
+dist_tangential_p1=6.55902404e-05
+dist_tangential_p2=4.25888065e-05
+dist_tangential_p3=0
+dist_tangential_p4=0
+skew_coefficient=0
+[extrinsic_projection_parameter.camera_pos_1]
+rotation=0.022325997631026096 -2.9644900316942571 -0.5898423351806098
+translation=5.0763116268094555 -14.119377918738097 534.70553644520203
+[extrinsic_projection_error.camera_pos_1]
+rotation=0.000827416545 0.00139300141 0.00206205086
+translation=0.0970297977 0.115780577 0.266741931
+[intrinsic_projection_parameter.camera_pos_2]
+focal_length=16562.527393745604 16560.14030436414
+principal_point=2083.5180372286068 1488.9902621651208
+dist_radial_k1=-0.087525286554407375
+dist_radial_k2=-1.9046353112525178
+dist_tangential_p1=0.000525896533312408
+dist_tangential_p2=0.00045019554914704719
+skew_coefficient=0
+[intrinsic_projection_error.camera_pos_2]
+focal_length=1.60591555 1.60532963
+principal_point=2.3455286 2.53395891
+dist_radial_k1=0.00102049916
+dist_radial_k2=0.0858879462
+dist_radial_k3=0
+dist_tangential_p1=3.48348694e-05
+dist_tangential_p2=3.57926365e-05
+dist_tangential_p3=0
+dist_tangential_p4=0
+skew_coefficient=0
+[extrinsic_projection_parameter.camera_pos_2]
+rotation=0.054972449005733906 -2.9834217094402429 0.019486082601119076
+translation=18.307573871466211 -2.0022261618120658 491.82714421004863
+[extrinsic_projection_error.camera_pos_2]
+rotation=0.000738075934 0.00137098681 0.00204789964
+translation=0.0720716044 0.077007331 0.239498109

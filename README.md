@@ -134,28 +134,28 @@ SUN-DICDataSets/
 │   ├── Photos/
 │   └── SSMaterialData/
 └── HEPlateWithHole/
-│   │   ├── GeneralDescription.md
-│   │   ├── PlateWithHole.md
-│   │   ├── Photos/
-│   │   ├── Calibration/
-│   │   ├── NoiseFloor/
-│   │   ├── RBM/
-│   │   ├── Test1/
-│   │   ├── Test2/
-│   │   ├── Test3/
-│   │   └── TestPlastic/
+    ├── GeneralDescription.md
+    ├── PlateWithHole.md
+    ├── Photos/
+    ├── Calibration/
+    ├── NoiseFloor/
+    ├── RBM/
+    ├── Test1/
+    ├── Test2/
+    ├── Test3/
+    └── TestPlastic/
 ```
 
 Where applicable, an image sequence is generally organized by camera and image bit depth:
 
 ```text
 TestName/
-├── Camera1/
-│   ├── 8bit/
-│   └── 16bit/
-├── Camera2/
-│   ├── 8bit/
-│   └── 16bit/
+├── 8bit/
+│   ├── Camera1/
+│   └── Camera2/
+├── 16bit/
+│   ├── Camera1/
+│   └── Camera2/
 ├── test_cam2_8bit.ini
 └── test_cam2_16bit.ini
 ```

@@ -1,4 +1,4 @@
 *.sdic
 SSGeometry/
 testcases.code-workspace
-
+changesetup.sh
